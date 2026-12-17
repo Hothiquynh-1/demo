@@ -1,7 +1,7 @@
 
 <?php
 
-require_once 'kqua.php';
+require_once 'xl.php';
 
 // Nhan du lieu tu form
 $amount = $_POST['amount'] ?? 0;

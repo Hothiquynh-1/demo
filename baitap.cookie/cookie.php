@@ -18,7 +18,7 @@ if(!empty($_POST["ho_ten"]) && !empty($_POST["email"]) && !empty($_POST["dia_chi
 
 <body bgcolor="#CCFFFF">
 <form id="form1" name="form1" method="post" action="cookie.php">
-<table width="400" border="0" cellpadding="0" align="center">
+<table width="400" border="0" cellpadding="0" align="center"
 <tr bgcolor="#990066">
 <td colspan="2" align="center"><strong><font color="#FFFFFF">INFORMATION LOGIN</font></strong></td>
 </tr>
